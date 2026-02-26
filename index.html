@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauty Store</title>
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="header">
+  <h1>BeautyStore</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Makeup</a>
+    <a href="#">Skincare</a>
+    <a href="#">Offers</a>
+    <span class="cart">🛒 Cart (<span id="cartCount">0</span>)</span>
+  </nav>
+</header>
+
+<!-- Banner Slider -->
+<div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+
+    <div class="swiper-slide">
+      <img src="https://media6.ppl-media.com/tr:w-1280,c-at_max,pr-true,dpr-2/mediafiles/ecomm/misc/1770188669_variant-1_2596x836.jpeg">
+    </div>
+
+    <div class="swiper-slide">
+      <img src="https://media6.ppl-media.com/tr:w-1280,c-at_max,pr-true,dpr-2/mediafiles/ecomm/misc/1770123465_dermdoc-_niacinamide-serum-new_2596x836.jpeg">
+    </div>
+
+    <div class="swiper-slide">
+      <img src="https://media6.ppl-media.com/tr:w-1280,c-at_max,pr-true,dpr-2/mediafiles/ecomm/misc/1770123478_maybelline-mascara-makeup-copy-1_2596x836.jpeg">
+    </div>
+
+  </div>
+
+  <div class="swiper-pagination"></div>
+  <div class="swiper-button-next"></div>
+  <div class="swiper-button-prev"></div>
+</div>
+
+<!-- Categories -->
+<section class="categories">
+  <h2>Shop by Category</h2>
+  <div class="category-grid">
+    <div class="category-card">Makeup</div>
+    <div class="category-card">Skincare</div>
+    <div class="category-card">Haircare</div>
+    <div class="category-card">Fragrance</div>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="products">
+  <h2>Featured Products</h2>
+  <div class="product-grid">
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9YzJZcuxjE8cAIW4B0-lEHDfMXE_dI20vgAWABoqFdZ9E-ODbX63QYUgzJhI&s">
+      <p>Maybelline Lipstick</p>
+      <span>₹499</span>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSu6NXsOBVWm-wyVk7FRNN1Bmhag-NLwuqSwqqjzwfKpuOVBvTMCyQEAVd4A&s">
+      <p>Vitamin C Serum</p>
+      <span>₹799</span>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC4t01x8mf7Vyk7vEy9i2WQkfu1A6bLu558OkdBt-TY-jCc95B4byi4kYP8w&s">
+      <p>Lakme Mascara</p>
+      <span>₹399</span>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZioGObv-U1L-1Bp7kQpj8DnK-8j9pEKVvSMrfgpYKkI1vBtNqQZ04dviilEQ&s">
+      <p>Cetaphil Face Wash</p>
+      <span>₹299</span>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>© 2026 BeautyStore. All rights reserved.</p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
